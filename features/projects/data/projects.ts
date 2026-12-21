@@ -2,6 +2,32 @@ import type { Project } from "../types";
 
 export const projects: Project[] = [
     {
+    slug: "huddle",
+    title: "Huddle", 
+    description:
+      "A full-stack activity-based social platform where users can discover activities, connect with others, and host experiences.",
+    category: "Website",
+    year: 2026,
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "GraphQL",
+      "Apollo Client",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Socket.IO",
+      "JWT Authentication"
+    ],
+    image: "/images/projects/huddle.png",
+    liveUrl: "https://huddle-platform-green.vercel.app/",
+    githubUrl: "https://github.com/Adi-jain12/huddle-platform",
+    size: "large",
+    company: "Personal Project",
+  },
+    {
     slug: "proclink",
     title: "Proclink", 
     description:
