@@ -2,35 +2,35 @@
 
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
+
 @theme {
-  /* Base colors — light theme is the default (#F8F7F4) */
+  /* Base colors — light theme */
   --color-background: #f8f7f4;
-  --color-foreground: #e04b22;
+  --color-foreground: #1e4597;
   --color-text: #0a0a0a;
   --color-text-muted: #5c5c5c;
 
-  /* Accent palette */
-  --color-accent: #e04b22;
-  --color-accent-light: #f06a42;
-  --color-accent-dark: #cd5230;
+  /* Accent palette — Royal Blue */
+  --color-accent: #1e4597;
+  --color-accent-light: #4169b8;
+  --color-accent-dark: #163574;
 
-  /* Surface colors (cards, sections, etc.) */
+  /* Surface colors */
   --color-surface: #ffffff;
-  --color-surface-hover: #f3f2ef;
+  --color-surface-hover: #f0f2f7;
   --color-border: rgba(10, 10, 10, 0.08);
 
   /* Typography */
   --font-mono: var(--font-vg), "VG", "Georgia", serif;
 
-  /* Breakpoints — 3xl targets large/ultrawide screens (1800px+) */
-  --breakpoint-3xl: 112.5rem; /* 1800px at 16px root */
+  /* Breakpoints */
+  --breakpoint-3xl: 112.5rem;
 
   /* Motion */
   --animate-home-marquee: home-marquee 28s linear infinite;
 }
 
 :root {
-  /* Sticky header — used to size above-the-fold hero */
   --header-height: 3.25rem;
 }
 
@@ -49,31 +49,38 @@
 :root,
 [data-theme="light"] {
   --color-background: #f8f7f4;
-  --color-foreground: #e04b22;
+  --color-foreground: #1e4597;
   --color-text: #0a0a0a;
   --color-text-muted: #5c5c5c;
-  --color-accent: #e04b22;
-  --color-accent-light: #f06a42;
-  --color-accent-dark: #cd5230;
+
+  --color-accent: #1e4597;
+  --color-accent-light: #4169b8;
+  --color-accent-dark: #163574;
+
   --color-surface: #ffffff;
-  --color-surface-hover: #f3f2ef;
+  --color-surface-hover: #f0f2f7;
   --color-border: rgba(10, 10, 10, 0.08);
+
   color-scheme: light;
 }
 
 [data-theme="dark"] {
-  --color-background: #141414;
-  --color-foreground: #f58361;
-  --color-text: #eaeaea;
-  --color-text-muted: #a0a0a0;
-  --color-accent: #f58361;
-  --color-accent-light: #f9a88e;
-  --color-accent-dark: #d45f3e;
-  --color-surface: #1c1c1c;
-  --color-surface-hover: #252525;
-  --color-border: #2a2a2a;
+  --color-background: #141820;
+  --color-foreground: #f9f8e8;
+  --color-text: #f9f8e8;
+  --color-text-muted: #a5adbd;
+
+  --color-accent: #6d91df;
+  --color-accent-light: #91aceb;
+  --color-accent-dark: #4c70bd;
+
+  --color-surface: #1c2432;
+  --color-surface-hover: #263249;
+  --color-border: #303b4e;
+
   color-scheme: dark;
 }
+
 
 @layer base {
   html,

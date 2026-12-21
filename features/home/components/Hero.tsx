@@ -15,7 +15,6 @@ import { Chip } from "@/components/ui/Chip";
 // ───────────────── Tokens ─────────────────
 
 const CREAM = "#F1E7D2";
-const CTA_RED = "#cd5230";
 const HEADLINE_PILL_BLUE_GRADIENT = `
   radial-gradient(
     circle at 72% 40%,
@@ -31,7 +30,7 @@ const HEADLINE_PILL_BLUE_GRADIENT = `
     #1d4ed8 100%
   )
 `;
-const POSTER_GRADIENT = `
+const HEADLINE_PILL_POSTER_GRADIENT = `
   radial-gradient(
     circle at 82% 50%,
     rgba(255,140,70,0.22) 0%,
@@ -50,7 +49,21 @@ const POSTER_GRADIENT = `
   )
 `;
 
-const ORANGE_CARD_DIVIDER = "rgba(241,231,210,0.16)";
+const CARD_GRADIENT = `
+  radial-gradient(
+    circle at 82% 50%,
+    color-mix(in srgb, var(--color-accent-light) 28%, transparent) 0%,
+    transparent 48%
+  ),
+  linear-gradient(
+    110deg,
+    var(--color-accent-dark) 0%,
+    var(--color-accent) 58%,
+    var(--color-accent-light) 100%
+  )
+`;
+
+const CARD_DIVIDER = "rgba(249,248,232,0.18)";
 
 // Headline inline pills (face + blob) — shared box so both scale with the title
 const HEADLINE_PILL = {
@@ -59,7 +72,7 @@ const HEADLINE_PILL = {
 } as const;
 
 const HEADLINE_PILL_SHELL_STYLE: React.CSSProperties = {
-  background: POSTER_GRADIENT,
+  background: HEADLINE_PILL_POSTER_GRADIENT,
   boxShadow:
     "0 12px 28px -16px rgba(224, 75, 34, 0.6), inset 0 0 0 1px rgba(0,0,0,0.04)",
 };
@@ -138,12 +151,12 @@ export function Hero() {
       aria-label="Aditya Jain — portfolio"
       className="relative grid min-h-[calc(100svh-var(--header-height))] w-full grid-rows-[auto_auto] overflow-visible bg-background transition-colors duration-300 md:h-[calc(100svh-var(--header-height))] md:grid-rows-[minmax(0,1fr)_auto]"
     >
-      {/* Cream hero — headline + CTAs, centered like laptop on all desktop widths */}
+      {/* Hero intro — headline + CTAs, centered on desktop */}
       <div className="relative flex min-h-0 flex-col overflow-visible bg-background transition-colors duration-300 md:justify-center">
         <HeroIntro />
       </div>
 
-      {/* Orange card — same container + padding as CurrentExperienceSection */}
+      {/* Blue highlights card — same container + padding as CurrentExperienceSection */}
       <div
         className={`relative flex min-h-0 shrink-0 flex-col overflow-visible bg-background pt-3 pb-4 transition-colors duration-300 sm:pt-4 md:pt-4 md:pb-4 lg:pb-6 ${HERO_SECTION_PADDING}`}
       >
@@ -156,7 +169,7 @@ export function Hero() {
 }
 
 // ═════════════════════════════════════════════════════════
-// Cream hero — left-aligned headline + CTAs, top margin only
+// Hero intro — left-aligned headline + CTAs, top margin only
 // ═════════════════════════════════════════════════════════
 
 function HeroIntro() {
@@ -333,9 +346,9 @@ function CtaPrimary({ href, label }: { href: string; label: string }) {
       href={href}
       className={`${CTA_BUTTON_CLASS} overflow-hidden`}
       style={{
-        backgroundColor: CTA_RED,
-        color: CREAM,
-        boxShadow: "0 14px 32px -16px rgba(224,75,34,0.65)",
+        backgroundColor: "var(--color-accent)",
+        color: "#F9F8E8",
+        boxShadow: "0 14px 32px -16px color-mix(in srgb, var(--color-accent) 55%, transparent)",
       }}
     >
       <span className="relative z-10 mt-2 shrink-0">{label}</span>
@@ -384,7 +397,7 @@ function ArrowUpRight({ className = "" }: { className?: string }) {
 }
 
 // ═════════════════════════════════════════════════════════
-// Orange Card
+// Blue highlights card
 // ═════════════════════════════════════════════════════════
 
 function OrangeCard() {
@@ -394,21 +407,21 @@ function OrangeCard() {
 
       <article
         className="relative hidden w-full overflow-hidden rounded-[1.4rem] sm:rounded-[1.8rem] md:block lg:rounded-[2.2rem]"
-        style={{ backgroundImage: POSTER_GRADIENT }}
+        style={{ backgroundImage: CARD_GRADIENT }}
       >
         <div
           className="relative grid items-stretch md:grid-cols-[minmax(0,0.88fr)_minmax(0,2.12fr)]"
-          style={{ color: CREAM }}
+          style={{ color: "#F9F8E8" }}
         >
           {/* Left intro */}
-          <div className="flex min-w-0 flex-col px-6 py-8 sm:px-8 md:border-r md:border-[rgba(241,231,210,0.16)] md:py-8 lg:px-8 lg:py-10">
+          <div className="flex min-w-0 flex-col px-6 py-8 sm:px-8 md:border-r md:border-[rgba(249,248,232,0.18)] md:py-8 lg:px-8 lg:py-10">
             <Chip variant="success" showDot className="w-fit">
               Available for full-time opportunities
             </Chip>
 
             <h2
               className="mt-6 max-w-[16ch] text-left font-heading text-[1.45rem] font-bold leading-[1.1] tracking-tight sm:text-[1.6rem] md:text-[1.75rem] lg:text-[2rem] xl:text-[2.2rem]"
-              style={{ color: CREAM }}
+              style={{ color: "#F9F8E8" }}
             >
               Build.
               <br />
@@ -447,11 +460,11 @@ function DesktopHighlightCell({
   const cellStyle: React.CSSProperties = {};
 
   if (column > 0) {
-    cellStyle.borderLeft = `1px solid ${ORANGE_CARD_DIVIDER}`;
+    cellStyle.borderLeft = `1px solid ${CARD_DIVIDER}`;
   }
 
   if (row > 0) {
-    cellStyle.borderTop = `1px solid ${ORANGE_CARD_DIVIDER}`;
+    cellStyle.borderTop = `1px solid ${CARD_DIVIDER}`;
   }
 
   return (
@@ -463,9 +476,9 @@ function DesktopHighlightCell({
         aria-hidden
         className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-[17px] sm:h-11 sm:w-11 sm:text-[19px] lg:h-12 lg:w-12 lg:text-[21px]"
         style={{
-          backgroundColor: "rgba(10,10,10,0.78)",
-          color: CREAM,
-          boxShadow: "0 10px 24px -14px rgba(0,0,0,0.6)",
+          backgroundColor: "rgba(255,255,255,0.14)",
+          color: "#F9F8E8",
+          boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12)",
         }}
       >
         <item.icon />
@@ -489,7 +502,7 @@ function DesktopHighlightCell({
 }
 
 // ═════════════════════════════════════════════════════════
-// Mobile card stack — poster-style boxes (hidden on md+)
+// Mobile highlights stack (hidden on md+)
 // ═════════════════════════════════════════════════════════
 
 function MobileCardStack() {
@@ -505,11 +518,11 @@ function MobileOrangeIntroCard() {
   return (
     <div
       className="relative overflow-hidden rounded-[1.4rem] px-5 py-7"
-      style={{ backgroundImage: POSTER_GRADIENT, color: CREAM }}
+      style={{ backgroundImage: CARD_GRADIENT, color: "#F9F8E8" }}
     >
       <h2
         className="relative max-w-[16ch] text-left font-heading text-[1.45rem] font-bold leading-[1.1] tracking-tight sm:text-[1.6rem]"
-        style={{ color: CREAM }}
+        style={{ color: "#F9F8E8" }}
       >
         Build.
         <br />
@@ -554,9 +567,9 @@ function MobileHighlightRow({
         aria-hidden
         className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-[17px]"
         style={{
-          backgroundColor: "rgba(10,10,10,0.78)",
-          color: CREAM,
-          boxShadow: "0 10px 24px -14px rgba(0,0,0,0.6)",
+          backgroundColor: "rgba(255,255,255,0.14)",
+          color: "#F9F8E8",
+          boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12)",
         }}
       >
         <item.icon />
