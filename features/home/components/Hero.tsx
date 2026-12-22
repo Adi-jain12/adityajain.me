@@ -14,7 +14,8 @@ import { Chip } from "@/components/ui/Chip";
 
 // ───────────────── Tokens ─────────────────
 
-const CREAM = "#F1E7D2";
+const CREAM = "#F8F7F4";
+
 const HEADLINE_PILL_BLUE_GRADIENT = `
   radial-gradient(
     circle at 72% 40%,
@@ -30,6 +31,7 @@ const HEADLINE_PILL_BLUE_GRADIENT = `
     #1d4ed8 100%
   )
 `;
+
 const HEADLINE_PILL_POSTER_GRADIENT = `
   radial-gradient(
     circle at 82% 50%,
@@ -52,14 +54,14 @@ const HEADLINE_PILL_POSTER_GRADIENT = `
 const CARD_GRADIENT = `
   radial-gradient(
     circle at 82% 50%,
-    color-mix(in srgb, var(--color-accent-light) 28%, transparent) 0%,
-    transparent 48%
+    color-mix(in srgb, var(--color-accent) 12%, transparent) 0%,
+    transparent 55%
   ),
   linear-gradient(
     110deg,
     var(--color-accent-dark) 0%,
-    var(--color-accent) 58%,
-    var(--color-accent-light) 100%
+    var(--color-accent) 75%,
+    var(--color-accent) 100%
   )
 `;
 
@@ -344,7 +346,7 @@ function CtaPrimary({ href, label }: { href: string; label: string }) {
   return (
     <Link
       href={href}
-      className={`${CTA_BUTTON_CLASS} overflow-hidden`}
+      className={`${CTA_BUTTON_CLASS}  overflow-hidden`}
       style={{
         backgroundColor: "var(--color-accent)",
         color: "#F9F8E8",

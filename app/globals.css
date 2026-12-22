@@ -6,14 +6,14 @@
 @theme {
   /* Base colors — light theme */
   --color-background: #f8f7f4;
-  --color-foreground: #1e4597;
+  --color-foreground: #183779;
   --color-text: #0a0a0a;
   --color-text-muted: #5c5c5c;
 
   /* Accent palette — Royal Blue */
-  --color-accent: #1e4597;
-  --color-accent-light: #4169b8;
-  --color-accent-dark: #163574;
+  --color-accent: #183779;
+  --color-accent-light: #41609B;
+  --color-accent-dark: #102653;
 
   /* Surface colors */
   --color-surface: #ffffff;
@@ -49,13 +49,13 @@
 :root,
 [data-theme="light"] {
   --color-background: #f8f7f4;
-  --color-foreground: #1e4597;
+  --color-foreground: #183779;
   --color-text: #0a0a0a;
   --color-text-muted: #5c5c5c;
 
-  --color-accent: #1e4597;
-  --color-accent-light: #4169b8;
-  --color-accent-dark: #163574;
+  --color-accent: #183779;
+  --color-accent-light: #41609B;
+  --color-accent-dark: #102653;
 
   --color-surface: #ffffff;
   --color-surface-hover: #f0f2f7;
@@ -70,9 +70,10 @@
   --color-text: #f9f8e8;
   --color-text-muted: #a5adbd;
 
-  --color-accent: #6d91df;
-  --color-accent-light: #91aceb;
-  --color-accent-dark: #4c70bd;
+
+  --color-accent: #5275B8;
+  --color-accent-light: #7695D0;
+  --color-accent-dark: #3D5D9B;
 
   --color-surface: #1c2432;
   --color-surface-hover: #263249;
