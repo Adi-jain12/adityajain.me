@@ -6,6 +6,12 @@ export const projects: Project[] = [
     title: "Huddle", 
     description:
       "A full-stack activity-based social platform where users can discover activities, connect with others, and host experiences.",
+     impact: [
+  "Architected and developed a full-stack social platform enabling users to discover, join, and organize real-world activities.",
+  "Implemented JWT-based authentication with access and refresh token rotation, refresh session management, and server-side token invalidation.",
+  "Designed GraphQL APIs and relational database architecture using PostgreSQL and Prisma ORM, implementing role-based authorization and activity participation workflows.",
+  "Built real-time in-app and browser push notifications using Socket.IO, Web Push API, and Service Workers for instant join request and status updates.",
+],
     category: "Website",
     year: 2026,
     tags: [
@@ -15,7 +21,7 @@ export const projects: Project[] = [
       "Node.js",
       "Express.js",
       "GraphQL",
-      "Apollo Client",
+      "Apollo Client/Server",
       "PostgreSQL",
       "Prisma ORM",
       "Socket.IO",
@@ -32,9 +38,22 @@ export const projects: Project[] = [
     title: "Proclink", 
     description:
       "A modern corporate website showcasing Proclink's enterprise technology solutions, AI capabilities, services, and digital transformation expertise.",
+    impact: [
+  "Built the frontend for a dual-system platform supporting content and product management workflows.",
+  "Integrated GraphQL APIs with Apollo Client to manage products, categories, CMS pages, and SEO metadata.",
+  "Developed a CMS dashboard for creating pages, publishing content, and managing website configurations.",
+],
     category: "Website",
     year: 2026,
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "GraphQL" , "Apollo Client"],
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "GraphQL",
+      "Apollo Client/Server",
+    ],
     image: "/images/projects/proclink.webp",
     liveUrl: "https://www.proclink.com/",
     // githubUrl: "https://github.com/adityajain/project-two",
@@ -46,7 +65,12 @@ export const projects: Project[] = [
     title: "Rishi",
     description:
       "Developed a responsive marketing website for an enterprise AI platform focused on industrial operations and decision intelligence.",
-    category: "Website",
+    impact: [
+  "Engineered the frontend for a unified platform handling both content and product management operations.",
+  "Connected GraphQL APIs via Apollo Client to handle product catalogs, categories, CMS pages, and SEO metadata.",
+  "Created an internal CMS dashboard for page building, content publishing, and website configuration control.",
+],
+      category: "Website",
     year: 2026,
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "GraphQL" , "Apollo Client"],
     image: "/images/projects/rishi.webp",
@@ -60,7 +84,12 @@ export const projects: Project[] = [
     title: "Cyvra",
     description:
       "Designed and developed a cybersecurity awareness platform enabling organizations to improve employee security behavior through phishing simulations, compliance training, gamified learning modules, and awareness programs.",
-    category: "Website",
+    impact: [
+  "Developed a responsive marketing website for the cybersecurity awareness platform, showcasing its features and benefits.",
+  "Implemented a user-friendly dashboard for managing phishing simulations, training modules, and awareness programs.",
+  "Integrated analytics and reporting features to track employee engagement and performance in security awareness initiatives.",
+],
+      category: "Website",
     year: 2025,
     tags: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
     image: "/images/projects/cyvra-client.webp",
@@ -74,7 +103,12 @@ export const projects: Project[] = [
     title: "Fansportiz",
     description:
       "Enhanced a fantasy sports platform by creating responsive user experiences for team creation and contest participation, implementing live match updates and scoring, and building validation systems to enforce sport-specific team selection rules.",
-    category: "Website",
+    impact: [
+  "Enhanced the platform by building responsive UI modules for team creation, contest participation, and multi-sport gameplay.",
+  "Implemented real-time match updates and scoring systems using Socket.IO for live data synchronization.",
+  "Developed rule-based team validation logic enforcing sport-specific constraints and player selection criteria.",
+],
+      category: "Website",
     year: 2025,
     tags: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
     image: "/images/projects/fansportiz.webp",
@@ -97,31 +131,4 @@ export const projects: Project[] = [
     size: "large",
     company: "Personal Project",
   },
-  // {
-  //   slug: "adstock",
-  //   title: "Adstock",
-  //   description:
-  //     "Adstock is a platform that allows you to manage your inventory and sales.",
-  //   category: "App",
-  //   year: 2024,
-  //   tags: ["React", "Node.js", "Tailwind CSS", "JavaScript", "TypeScript", "MongoDB", "Express", "RESTful API", "AWS"],
-  //   image: "/images/projects/adstock.png",
-  //   // liveUrl: "https://main.d34bxybpjtg254.amplifyapp.com/",
-  //   githubUrl: "https://github.com/Adi-jain12/nextjs-inventory-management",
-  //   size: "large",
-  //   company: "Personal Project",
-  // },
-  // {
-  //   slug: "project-six",
-  //   title: "Project Two", 
-  //   description:
-  //     "A brief description of the second project and what it accomplishes.",
-  //   category: "App",
-  //   year: 2023,
-  //   tags: ["React", "Node.js"],
-  //   image: "/images/projects/sleeping-dog.jpg",
-  //   liveUrl: "https://example.com",
-  //   githubUrl: "https://github.com/adityajain/project-two",
-  //   size: "large",
-  // },
 ];

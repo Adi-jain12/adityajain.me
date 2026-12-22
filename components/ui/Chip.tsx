@@ -24,8 +24,8 @@ export const chipVariants = {
   ),
   success: cn(
     CHIP_BASE,
-    "gap-2 border border-green-400/25 bg-green-500/10 px-4 py-2.5 tracking-[0.22em] text-green-400",
-    "sm:border-0 sm:bg-green-500/20 sm:tracking-wider sm:text-green-500"
+    "gap-2 border border-green-400/25 bg-green-600/80 px-4 py-2.5 tracking-[0.22em] text-white",
+    "sm:border-0 sm:bg-green-600/80 sm:tracking-wider sm:text-white"
   ),
   accentOutline: cn(
     CHIP_BASE,

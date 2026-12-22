@@ -570,7 +570,7 @@ function MobileHighlightRow({
         className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-[17px]"
         style={{
           backgroundColor: "rgba(255,255,255,0.14)",
-          color: "#F9F8E8",
+          color: "var(--color-accent-light)",
           boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12)",
         }}
       >

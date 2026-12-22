@@ -69,19 +69,18 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
         {project.title}
       </h1>
 
-      {project.image && (
-       <div className="overflow-hidden rounded-lg border border-border bg-surface">
-  <Image
-    src={project.image}
-    alt={`${project.title} Project`}
-    width={1600}
-    height={900}
-    className="h-auto w-full"
-    sizes="(max-width: 1280px) 100vw, 1280px"
-    priority
-  />
-</div>
-      )}
+    {project.image && (
+  <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-border bg-surface">
+    <Image
+      src={project.image}
+      alt={`${project.title} Project`}
+      fill
+      className="object-cover"
+      sizes="(max-width: 1280px) 100vw, 1280px"
+      priority
+    />
+  </div>
+)}
 
       <div className="flex flex-col gap-8 py-4 md:flex-row md:gap-8">
         <div className="flex flex-1 flex-col gap-4 md:gap-8">
@@ -102,11 +101,23 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
               </div>
             </MetaRow>
           )}
+         
         </div>
 
-        {project.description && (
+        {(project.description || project.impact?.length) && (
           <div className="flex flex-1 flex-col gap-4 md:sticky md:top-20 md:h-fit">
-            <p className="leading-relaxed text-text">{project.description}</p>
+            {project.description && (
+              <p className="leading-relaxed text-text font-semibold text-lg">{project.description}</p>
+            )}
+            {project.impact && project.impact.length > 0 && (
+              <ul className="list-disc space-y-2 pl-5 text-text">
+                {project.impact.map((point) => (
+                  <li key={point} className="leading-relaxed">
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         )}
       </div>

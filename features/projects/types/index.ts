@@ -4,6 +4,7 @@ export interface Project {
   slug: string;
   title: string;
   description: string;
+  impact?: string[];
   category?: string;
   year?: number;
   tags: string[];
