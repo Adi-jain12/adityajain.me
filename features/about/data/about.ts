@@ -2,9 +2,9 @@ import type { AboutData } from "../types";
 
 export const aboutData: AboutData = {
   description: [
-    "I'm a Full-Stack Developer who enjoys building web applications that are both technically robust and thoughtfully designed. My interests lie at the intersection of engineering and user experience where clean architecture, scalable systems, and intuitive interfaces come together to create meaningful products.",
-    "With experience across the MERN stack, Next.js, PostgreSQL, AWS, and modern web technologies, I focus on building applications that are maintainable, performant, and user-centric. I care deeply about the craft of software development from designing efficient APIs and structuring codebases to refining the details that make a product feel polished.",
-    "Beyond professional work, I enjoy exploring new technologies, experimenting with side projects, and staying current with advancements in web development, cloud technologies, and AI-powered tools. I'm constantly learning, building, and looking for better ways to turn ideas into impactful digital experiences.",
+    "I'm a Full-Stack Developer with 2.6 years of professional experience building web applications, working across both frontend and backend development. I enjoy solving engineering challenges and building products that balance functionality, performance, and user experience.",
+    "My experience includes working with the MERN stack, Next.js, TypeScript, GraphQL, PostgreSQL, and AWS. I have worked on developing REST and GraphQL APIs, designing database structures, implementing authentication systems, and building responsive user interfaces. I focus on writing clean, maintainable code and developing applications with a strong foundation in scalability and performance.",
+    "Beyond professional experience, I enjoy building side projects and exploring emerging technologies, particularly AI and LLM integration. I'm always looking to expand my knowledge, improve my engineering skills, and build practical solutions that turn ideas into meaningful products.",
   ],
 
   photoCaption: "Photo of Aditya",
@@ -126,6 +126,7 @@ export const aboutData: AboutData = {
             "Node.js",
             "Express.js",
             "GraphQL",
+            "Apollo Client/Server",
             "MongoDB",
             "Socket.IO",
           ],
