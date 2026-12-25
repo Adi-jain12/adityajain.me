@@ -17,51 +17,59 @@ import { Chip } from "@/components/ui/Chip";
 const CREAM = "#F8F7F4";
 
 const HEADLINE_PILL_BLUE_GRADIENT = `
-  radial-gradient(
-    circle at 72% 40%,
-    rgba(59, 130, 246, 0.18) 0%,
-    transparent 48%
+   radial-gradient(
+    circle at 82% 50%,
+    color-mix(in srgb, var(--color-accent-light) 22%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent-light) 10%, transparent) 24%,
+    transparent 46%
   ),
   linear-gradient(
-    118deg,
-    #0f172a 0%,
-    #1e293b 18%,
-    #1e3a8a 48%,
-    #2563eb 78%,
-    #1d4ed8 100%
+    90deg,
+    color-mix(in srgb, var(--color-accent) 65%, #000000) 0%,
+    color-mix(in srgb, var(--color-accent) 75%, #000000) 14%,
+    color-mix(in srgb, var(--color-accent) 85%, #000000) 32%,
+    var(--color-accent) 48%,
+    color-mix(in srgb, var(--color-accent) 90%, var(--color-accent-light)) 64%,
+    color-mix(in srgb, var(--color-accent) 75%, var(--color-accent-light)) 82%,
+    var(--color-accent-light) 100%
   )
 `;
 
 const HEADLINE_PILL_POSTER_GRADIENT = `
   radial-gradient(
     circle at 82% 50%,
-    rgba(255,140,70,0.22) 0%,
-    rgba(255,140,70,0.10) 24%,
+    rgba(255, 125, 55, 0.22) 0%,
+    rgba(255, 125, 55, 0.10) 24%,
     transparent 46%
   ),
   linear-gradient(
     90deg,
-    #2a120d 0%,
-    #3a1710 14%,
-    #562014 32%,
-    #742817 48%,
-    #94311b 64%,
-    #bc4122 82%,
-    #e85a2f 100%
+    #6f230f 0%,
+    #812910 14%,
+    #963013 32%,
+    #a93817 48%,
+    #b53e1b 64%,
+    #c24720 82%,
+    #d05228 100%
   )
 `;
 
 const CARD_GRADIENT = `
-  radial-gradient(
+   radial-gradient(
     circle at 82% 50%,
-    color-mix(in srgb, var(--color-accent) 12%, transparent) 0%,
-    transparent 55%
+    color-mix(in srgb, var(--color-accent-light) 22%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent-light) 10%, transparent) 24%,
+    transparent 46%
   ),
   linear-gradient(
-    110deg,
-    var(--color-accent-dark) 0%,
-    var(--color-accent) 75%,
-    var(--color-accent) 100%
+    90deg,
+    color-mix(in srgb, var(--color-accent) 65%, #000000) 0%,
+    color-mix(in srgb, var(--color-accent) 75%, #000000) 14%,
+    color-mix(in srgb, var(--color-accent) 85%, #000000) 32%,
+    var(--color-accent) 48%,
+    color-mix(in srgb, var(--color-accent) 90%, var(--color-accent-light)) 64%,
+    color-mix(in srgb, var(--color-accent) 75%, var(--color-accent-light)) 82%,
+    var(--color-accent-light) 100%
   )
 `;
 
