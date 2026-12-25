@@ -112,10 +112,10 @@ export const aboutData: AboutData = {
           description:
             "Built production React.js and Next.js applications with API integrations, real-time communication, and frontend performance improvements.",
           achievements: [
-            "Built React.js and Next.js modules for production web applications, leveraging SSR and ISR to improve initial page rendering and SEO.",
-            "Integrated GraphQL APIs and Socket.IO-based real-time communication to deliver efficient data fetching, live updates, and dynamic user experiences.",
-            "Optimized frontend performance through lazy loading, code splitting, and memoization, reducing unnecessary re-renders in data-intensive views.",
-            "Collaborated with product, QA, and backend teams throughout feature development, testing, and release cycles.",
+            "Built and maintained production React.js and Next.js features using SSR and ISR to improve page load times and SEO.",
+            "Integrated GraphQL queries and mutations alongside Socket.IO events for responsive data sync and real-time updates.",
+            "Optimized complex UI flows via code splitting, lazy loading, and memoization, cutting initial bundle size by 18% and reducing re-renders on high-interaction views.",
+            "Partnered with product, backend, and QA teams across feature delivery, debugging, and release cycles to ship reliable production updates.",
           ],
           technologies: [
             "TypeScript",
@@ -140,9 +140,9 @@ export const aboutData: AboutData = {
           description:
             "Developed responsive React.js interfaces, integrated APIs, and improved MongoDB performance across application features.",
           achievements: [
-            "Developed responsive React.js interfaces for internal and customer-facing applications.",
-            "Integrated RESTful APIs to enable seamless communication between frontend and backend systems.",
-            "Improved MongoDB query performance through indexing and aggregation pipelines.",
+            "Built responsive React.js interfaces for internal and customer-facing applications, improving UI consistency and usability.",
+            "Integrated REST APIs across application modules to enable reliable communication between frontend and backend services.",
+            " Optimized MongoDB data retrieval using indexing and aggregation pipelines to improve query performance.",
             "Contributed to feature development, testing, and debugging throughout the software development lifecycle.",
           ],
           technologies: ["JavaScript", "React.js", "Node.js", "Express.js", "Tailwind CSS", "REST APIs", "MongoDB"],
